@@ -5,4 +5,4 @@ Version 4.1 has the same functionality as version 4.0 except the following aspec
 * Add no courses or no lessons text when there is no course / lesson available
 * Change username to full name for instructor for each course
 * Add progress bar for dialogs
-* change layout for featured courses
+* Updated layout for featured courses
