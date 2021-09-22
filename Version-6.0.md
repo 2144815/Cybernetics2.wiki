@@ -1,6 +1,6 @@
-Version 5.0 of Wits Learning platform
+Version 6.0 of Wits Learning platform
 
-Version 5.0 currently has the following features:
+Version 6.0 currently has the following features:
 
 * Register
 * Login
