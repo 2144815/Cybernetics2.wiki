@@ -24,4 +24,4 @@ Version 5.0 currently has the following features:
 * User can view another user's profile 
 * Instructor can assign tutors to the course
 * Students can ask questions in course forum 
-* Instructors, students and instructors can answer questions in course forum
+* Instructors, students and tutors can answer questions in course forum
